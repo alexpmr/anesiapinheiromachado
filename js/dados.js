@@ -146,7 +146,7 @@ var CONDECORACOES = [
 ];
 
 var LINHA_DO_TEMPO = [
-  { ano: "1904", texto: "Nasce em 5 de junho em Santo Antônio da Boa Vista, atual Itaí (SP); o currículo da família registra 1902, em Itapetininga, onde cresceu." },
+  { ano: "1902", texto: "Nasce em 5 de junho em Itapetininga (SP), filha de Gustavo Gomes Pinheiro Machado e Aurélia de Vasconcelos Pinheiro Machado." },
   { ano: "1921", data: "dez", texto: "Começa a estudar aviação em São Paulo, com o instrutor Fritz Roesler." },
   { ano: "1922", data: "17 mar", texto: "Primeiro voo solo, num biplano Caudron G.3." },
   { ano: "1922", data: "9 abr", texto: "Recebe o brevê internacional nº 77 do Aeroclube do Brasil (FAI)." },
