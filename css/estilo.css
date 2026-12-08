@@ -384,3 +384,25 @@ blockquote cite { display: block; margin-top: .5rem; font-style: normal; font-fa
 .medalha.compacta { padding: 1.1rem 1rem; }
 .medalha.compacta .medalha-disco { width: 58px; height: 58px; font-size: .95rem; margin-top: 14px; }
 .medalha.compacta h3 { font-size: 1.1rem; }
+
+/* ---------- Retrato na capa ---------- */
+.capa-aviao { width: 130px; margin-bottom: .5rem; }
+.capa-retrato { margin: 0 auto 1.6rem; width: 230px; }
+.capa-retrato-foto {
+  width: 230px; aspect-ratio: 420 / 532;
+  border-radius: 50% / 46%;
+  background-color: #2a2420;
+  background-image: url("https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg/960px-La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg");
+  background-size: 408.5% auto;
+  background-position: 10.3% 37.9%;
+  filter: sepia(.35) contrast(1.05);
+  border: 6px solid var(--ouro);
+  box-shadow: 0 0 0 4px var(--marinho), 0 0 0 7px var(--ouro), 8px 10px 0 7px rgba(0,0,0,.25);
+}
+.capa-retrato figcaption {
+  font-family: var(--f-maquina); font-size: .7rem; letter-spacing: .05em;
+  color: #c9c1ad; margin-top: 1.3rem;
+}
+@media (max-width: 720px) {
+  .capa-retrato, .capa-retrato-foto { width: 180px; }
+}
