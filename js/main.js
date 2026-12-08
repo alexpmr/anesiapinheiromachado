@@ -71,7 +71,8 @@
     var fig = el("figure", "foto" + (foto.src ? "" : " vazia"));
     fig.style.setProperty("--giro", ((i % 5) - 2) * 0.8 + "deg");
     var titulo = t(foto.titulo), credito = t(foto.credito);
-    var legenda = titulo + (foto.ano ? " (" + foto.ano + ")" : "");
+    var ano = t(foto.ano);
+    var legenda = titulo + (ano ? " (" + ano + ")" : "");
     if (foto.src) {
       var b = el("button", "foto-botao");
       b.type = "button";
@@ -93,7 +94,7 @@
     }
     var cap = el("figcaption");
     cap.appendChild(el("span", "foto-titulo", titulo));
-    if (foto.ano) cap.appendChild(el("span", "foto-ano", foto.ano));
+    if (ano) cap.appendChild(el("span", "foto-ano", ano));
     if (credito) cap.appendChild(el("small", "foto-credito", credito));
     fig.appendChild(cap);
     galeria.appendChild(fig);

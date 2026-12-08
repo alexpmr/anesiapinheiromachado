@@ -224,5 +224,15 @@ window.TRADUCAO = {
   "Alex Pinheiro Machado Rodrigues lança o primeiro site dedicado a ela.": "Alex Pinheiro Machado Rodrigues lance le premier site qui lui est consacré.",
   "Morre no Rio de Janeiro. Suas cinzas estão no Museu de Cabangu, em Santos Dumont (MG).": "Meurt à Rio de Janeiro. Ses cendres reposent au musée de Cabangu, à Santos Dumont (Minas Gerais).",
   "Criado o troféu Anesia Pinheiro Machado de Segurança de Voo.": "Création du trophée Anesia Pinheiro Machado de la sécurité des vols.",
-  "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Sortie du documentaire Anesia, um Voo no Tempo, de Ludmila Ferolla."
+  "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Sortie du documentaire Anesia, um Voo no Tempo, de Ludmila Ferolla.",
+  "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo": "Avec l’aviateur Reynaldo Gonçalves, de la Force publique de São Paulo",
+  "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0": "Revue A Cigarra · Archives publiques de l’État de São Paulo · CC BY-SA 4.0",
+  "Diante do Caudron G.3 “Bandeirante”": "Devant le Caudron G.3 « Bandeirante »",
+  "De óculos de voo, diante da hélice de um biplano": "Avec ses lunettes de vol, devant l’hélice d’un biplan",
+  "Em traje de montaria, com um cavalo": "En tenue d’équitation, avec un cheval",
+  "Na cabine aberta, de óculos de voo": "Dans un cockpit ouvert, lunettes de vol sur la tête",
+  "De macacão de voo, junto a um biplano": "En combinaison de vol, à côté d’un biplan",
+  "anos 1920": "années 1920",
+  "anos 1940": "années 1940",
+  "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica": "Musée aérospatial (MUSAL) · Brasiliana Fotográfica"
 };
