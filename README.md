@@ -1,6 +1,6 @@
-# Anésia Pinheiro Machado
+# Anesia Pinheiro Machado
 
-Site estático sobre a vida de **Anésia Pinheiro Machado** (1902–1999), pioneira da aviação brasileira e Decana Mundial da Aviação Feminina. Visual inspirado na aviação dos anos 1950.
+Site estático sobre a vida de **Anesia Pinheiro Machado** (1902–1999), pioneira da aviação brasileira e Decana Mundial da Aviação Feminina. Visual inspirado na aviação dos anos 1950.
 
 Não precisa de instalação nem de compilação: basta abrir `index.html` no navegador ou publicar a pasta em qualquer hospedagem estática (GitHub Pages, Netlify, etc.).
 
