@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 70">
+  <!-- Insígnia de asas (ilustração original) -->
+  <g fill="#c9a443" stroke="#7a5b18" stroke-width="1.5">
+    <path d="M100 30 C80 14 50 10 4 14 C24 20 38 24 48 28 C32 28 22 30 12 34 C34 36 50 38 60 40 C48 42 40 44 32 48 C56 48 76 46 92 42 Z"/>
+    <path d="M100 30 C120 14 150 10 196 14 C176 20 162 24 152 28 C168 28 178 30 188 34 C166 36 150 38 140 40 C152 42 160 44 168 48 C144 48 124 46 108 42 Z"/>
+    <circle cx="100" cy="36" r="17" fill="#b5302b"/>
+  </g>
+  <text x="100" y="42" text-anchor="middle" font-family="Georgia, serif" font-size="16" font-weight="bold" fill="#efe4c8">77</text>
+</svg>

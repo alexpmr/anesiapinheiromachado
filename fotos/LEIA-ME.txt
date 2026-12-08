@@ -1,0 +1,1 @@
+Coloque aqui as fotografias (JPG, PNG ou WEBP) e cadastre cada uma em js/dados.js, na lista GALERIA.
