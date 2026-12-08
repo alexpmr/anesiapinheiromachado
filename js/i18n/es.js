@@ -201,5 +201,13 @@ window.TRADUCAO = {
   "Criado o troféu Anesia Pinheiro Machado de Segurança de Voo.": "Se crea el trofeo Anesia Pinheiro Machado de Seguridad de Vuelo.",
   "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Estreno del documental Anesia, um Voo no Tempo, de Ludmila Ferolla.",
   "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo": "Con el aviador Reynaldo Gonçalves, de la Fuerza Pública de São Paulo",
-  "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0": "Revista A Cigarra · Archivo Público del Estado de São Paulo · CC BY-SA 4.0"
+  "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0": "Revista A Cigarra · Archivo Público del Estado de São Paulo · CC BY-SA 4.0",
+  "Diante do Caudron G.3 “Bandeirante”": "Delante del Caudron G.3 “Bandeirante”",
+  "De óculos de voo, diante da hélice de um biplano": "Con gafas de vuelo, delante de la hélice de un biplano",
+  "Em traje de montaria, com um cavalo": "En traje de montar, con un caballo",
+  "Na cabine aberta, de óculos de voo": "En la cabina abierta, con gafas de vuelo",
+  "De macacão de voo, junto a um biplano": "Con mono de vuelo, junto a un biplano",
+  "anos 1920": "años 1920",
+  "anos 1940": "años 1940",
+  "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica": "Museo Aeroespacial (MUSAL) · Brasiliana Fotográfica"
 };

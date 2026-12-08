@@ -42,6 +42,24 @@ var GALERIA = [
     credito: "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0"
   },
   {
+    src: "https://www.smithsonianeducation.org/scitech/impacto/images/aviation/avimage07a_large.jpg",
+    titulo: "Diante do Caudron G.3 “Bandeirante”",
+    ano: "1922",
+    credito: "Smithsonian Education · Impacto"
+  },
+  {
+    src: "https://brasilianafotografica.bn.gov.br/brasiliana/bitstream/handle/20.500.12156.1/13073/Anesia%20Pinheiro%20Machado%20-%20XIII%20-%20cx%2014.jpg.jpg?sequence=9&isAllowed=y",
+    titulo: "De óculos de voo, diante da hélice de um biplano",
+    ano: "anos 1920",
+    credito: "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica"
+  },
+  {
+    src: "https://brasilianafotografica.bn.gov.br/brasiliana/bitstream/handle/20.500.12156.1/13073/Anesia%20Pinheiro%20Machado%20-%20XII%20-%20cx%2014.jpg.jpg?sequence=8&isAllowed=y",
+    titulo: "Em traje de montaria, com um cavalo",
+    ano: "anos 1920",
+    credito: "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica"
+  },
+  {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg/960px-La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg",
     titulo: "Anesia nos Estados Unidos",
     ano: "c. 1948",
@@ -58,6 +76,18 @@ var GALERIA = [
     titulo: "Com o piloto Dean E. Robinson, da Pan American",
     ano: "c. 1948",
     credito: "Smithsonian Institution Archives · sem restrições conhecidas"
+  },
+  {
+    src: "https://www.smithsonianeducation.org/scitech/impacto/images/aviation/avimage08_large.jpg",
+    titulo: "Na cabine aberta, de óculos de voo",
+    ano: "anos 1940",
+    credito: "Smithsonian Education · Impacto"
+  },
+  {
+    src: "https://brasilianafotografica.bn.gov.br/brasiliana/bitstream/handle/20.500.12156.1/13073/Sem%20Identifica%c3%a7%c3%a3o%20-%20XIV%20-%20cx%2014.jpg.jpg?sequence=10&isAllowed=y",
+    titulo: "De macacão de voo, junto a um biplano",
+    ano: "",
+    credito: "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica"
   },
   { titulo: "Infância em Itapetininga", ano: "c. 1910" },
   { titulo: "O brevê nº 77", ano: "1922" },
