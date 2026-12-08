@@ -36,6 +36,13 @@ As fotos atuais vêm do Wikimedia Commons e só foram usadas imagens que permite
 domínio público, "sem restrições de direitos autorais conhecidas" (Smithsonian Institution Archives) e CC BY-SA 4.0 (recorte do jornal *A Noite*, Biblioteca Nacional). Os créditos aparecem no site.
 Por enquanto essas imagens são carregadas direto do Wikimedia; se preferir, baixe-as para `fotos/` e troque o endereço em `js/dados.js`.
 
+## Publicação
+
+A cada alteração no branch `main`, o GitHub Actions envia o site por FTP para a hospedagem (`.github/workflows/deploy.yml`).
+Para ativar, cadastre em **Settings › Secrets and variables › Actions** os secrets `FTP_SERVER`, `FTP_USERNAME` e `FTP_PASSWORD`
+(dados de FTP do painel da hospedagem). Se a pasta do site não for `public_html/`, crie a variável `FTP_SERVER_DIR`.
+Para publicar manualmente: aba **Actions › Publicar no provedor › Run workflow**.
+
 ## Contato
 
 Alex Pinheiro Machado · alexpmr@gmail.com
