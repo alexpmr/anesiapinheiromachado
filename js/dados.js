@@ -8,7 +8,7 @@
  *
  *    {
  *      src: "fotos/1922-caudron.jpg",
- *      titulo: "Anésia no Caudron G.3",
+ *      titulo: "Anesia no Caudron G.3",
  *      ano: "1922",
  *      credito: "Acervo da família"
  *    },
@@ -31,7 +31,7 @@ var GALERIA = [
   },
   {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg/960px-La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg",
-    titulo: "Anésia nos Estados Unidos",
+    titulo: "Anesia nos Estados Unidos",
     ano: "c. 1948",
     credito: "Smithsonian Institution Archives · sem restrições conhecidas"
   },
@@ -61,7 +61,7 @@ var GALERIA = [
 var DOCUMENTOS = [
   {
     titulo: "Recorte do jornal A Noite",
-    descricao: "Matéria de 15 de maio de 1940 sobre a exibição acrobática de Anésia para Elizabeth L. McQueen.",
+    descricao: "Matéria de 15 de maio de 1940 sobre a exibição acrobática de Anesia para Elizabeth L. McQueen.",
     ano: "1940",
     tipo: "Recorte de jornal",
     arquivo: "https://upload.wikimedia.org/wikipedia/commons/f/fc/An%C3%A9sia_Pinheiro_Machado_-_recorte_do_jornal_A_NOITE.jpg",
@@ -179,10 +179,10 @@ var LINHA_DO_TEMPO = [
   { ano: "1978", texto: "Na Austrália, é madrinha do primeiro Bandeirante do país, batizado com o seu nome." },
   { ano: "1980", texto: "Leva a memorabilia de Santos Dumont a museus de San Diego e Tóquio." },
   { ano: "1989", texto: "Recebe o Prêmio Edward Warner da OACI." },
-  { ano: "1992", texto: "Medalha de Brasília; publicada a biografia Anésia, de Augusto de Lima Neto." },
+  { ano: "1992", texto: "Medalha de Brasília; publicada a biografia Anesia, de Augusto de Lima Neto." },
   { ano: "1997", texto: "Homenageada pelo 30º Festival de Brasília do Cinema Brasileiro." },
   { ano: "1998", texto: "Alex Pinheiro Machado Rodrigues lança o primeiro site dedicado a ela." },
   { ano: "1999", data: "10 mai", texto: "Morre no Rio de Janeiro. Suas cinzas estão no Museu de Cabangu, em Santos Dumont (MG)." },
-  { ano: "2000", texto: "Criado o troféu Anésia Pinheiro Machado de Segurança de Voo." },
-  { ano: "2001", texto: "Lançamento do documentário Anésia, um Voo no Tempo, de Ludmila Ferolla." }
+  { ano: "2000", texto: "Criado o troféu Anesia Pinheiro Machado de Segurança de Voo." },
+  { ano: "2001", texto: "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla." }
 ];
