@@ -24,6 +24,12 @@
 
 var GALERIA = [
   {
+    src: "fotos/anesia-super-260.jpg",
+    titulo: "Na cabine do Navion Super 260, com as bandeiras dos países visitados",
+    ano: "c. 1951",
+    credito: "Acervo da família"
+  },
+  {
     src: "https://upload.wikimedia.org/wikipedia/commons/9/9b/An%C3%A9sia_Pinheiro_Machado_%281922%29.jpg",
     titulo: "Diante do Caudron G.3 do voo São Paulo–Rio",
     ano: "1922",
