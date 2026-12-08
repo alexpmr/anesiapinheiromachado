@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 100" fill="none" stroke="#1d2b4c" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Biplano estilizado (ilustração original) -->
+  <path d="M40 58 Q120 44 196 54 Q206 56 210 62 Q200 70 120 70 Q60 70 40 64 Z" fill="#c8b27a"/>
+  <path d="M40 58 L22 40 L34 40 L54 57" fill="#b5302b"/>
+  <path d="M30 63 L16 66 L36 68"/>
+  <rect x="78" y="24" width="96" height="9" rx="4" fill="#efe4c8"/>
+  <rect x="74" y="72" width="104" height="9" rx="4" fill="#efe4c8"/>
+  <path d="M96 33 L92 72 M156 33 L160 72 M96 33 L160 72 M156 33 L92 72" stroke-width="2"/>
+  <path d="M132 54 Q138 44 150 46" stroke-width="2.5"/>
+  <circle cx="212" cy="62" r="4" fill="#1d2b4c"/>
+  <path d="M214 42 Q220 62 214 82" stroke-width="2.5"/>
+  <circle cx="116" cy="88" r="6" fill="#1d2b4c"/>
+  <circle cx="160" cy="88" r="6" fill="#1d2b4c"/>
+  <path d="M116 82 L124 70 M160 82 L154 70" stroke-width="2"/>
+</svg>
