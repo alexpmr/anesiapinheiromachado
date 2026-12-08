@@ -65,12 +65,12 @@ sup a { text-decoration: none; font-family: var(--f-maquina); font-size: .7em; }
   font-family: var(--f-titulo); color: var(--ouro);
   text-decoration: none; font-size: 1.3rem; letter-spacing: .1em;
 }
-.menu ul { list-style: none; display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: 0; padding: 0; }
+.menu #menu-lista { list-style: none; display: flex; flex-wrap: wrap; gap: .2rem 1.4rem; margin: 0; padding: 0; }
 .menu a {
   font-family: var(--f-maquina); color: var(--papel);
   text-decoration: none; text-transform: uppercase; letter-spacing: .08em; font-size: .85rem;
 }
-.menu ul a:hover, .menu ul a:focus { color: var(--ouro); }
+.menu #menu-lista a:hover, .menu #menu-lista a:focus { color: var(--ouro); }
 .menu-botao {
   display: none; background: none; border: 2px solid var(--ouro); color: var(--ouro);
   font-family: var(--f-maquina); padding: .3rem .8rem; cursor: pointer;
@@ -355,9 +355,10 @@ blockquote cite { display: block; margin-top: .5rem; font-style: normal; font-fa
   .bilhete-principal { border-right: 0; border-bottom: 3px dashed var(--sepia); }
 }
 @media (max-width: 720px) {
-  .menu-botao { display: block; }
-  .menu ul { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--marinho); padding: 1rem 1.5rem; border-bottom: 3px solid var(--ouro); }
-  .menu ul.aberto { display: flex; }
+  .menu-botao { display: block; order: 3; }
+  .idiomas { order: 2; margin-left: auto; }
+  .menu #menu-lista { display: none; position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; background: var(--marinho); padding: 1rem 1.5rem; border-bottom: 3px solid var(--ouro); }
+  .menu #menu-lista.aberto { display: flex; }
   .linha::before { left: 8px; }
   .escala { grid-template-columns: 1fr; gap: .4rem; padding-left: 2rem; }
   .escala::after { left: -2px; }
@@ -401,3 +402,24 @@ blockquote cite { display: block; margin-top: .5rem; font-style: normal; font-fa
 @media (max-width: 720px) {
   .capa-retrato { max-width: 300px; }
 }
+
+/* ---------- Seletor de idioma ---------- */
+.idiomas { position: relative; flex-shrink: 0; }
+.idiomas summary {
+  list-style: none; cursor: pointer;
+  font-family: var(--f-maquina); color: var(--ouro); font-size: .85rem; letter-spacing: .1em;
+  border: 2px solid var(--ouro); padding: .25rem .6rem;
+}
+.idiomas summary::-webkit-details-marker { display: none; }
+.idiomas summary::after { content: " ▾"; }
+.idiomas[open] summary { background: var(--ouro); color: var(--marinho); }
+.idiomas ul {
+  position: absolute; right: 0; top: calc(100% + .5rem); z-index: 30;
+  list-style: none; margin: 0; padding: .4rem 0; min-width: 11rem;
+  background: var(--marinho); border: 2px solid var(--ouro);
+  box-shadow: 0 8px 20px rgba(0,0,0,.35);
+}
+.idiomas li a { display: block; padding: .45rem 1rem; }
+.idiomas li a:hover, .idiomas li a:focus { background: rgba(201,164,67,.18); color: var(--ouro); }
+.idiomas li a[aria-current] { color: var(--ouro); }
+.idiomas li a[aria-current]::before { content: "✈ "; }

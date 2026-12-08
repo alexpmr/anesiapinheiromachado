@@ -8,6 +8,24 @@
     return e;
   }
 
+  /* ---------- Idiomas ----------
+   * As páginas traduzidas (en/, es/, fr/, it/, de/) carregam js/dados.js
+   * e depois js/i18n/<idioma>.js, que define window.TRADUCAO: um dicionário
+   * "texto em português" -> "texto traduzido". Texto sem tradução aparece
+   * em português. window.RAIZ ("../") corrige caminhos locais nas subpastas.
+   */
+  var TR = window.TRADUCAO || {};
+  var RAIZ = window.RAIZ || "";
+  function t(s) { return s && TR[s] ? TR[s] : s; }
+  function caminho(s) { return s && !/^(https?:)?\/\//.test(s) ? RAIZ + s : s; }
+
+  var idiomas = document.querySelector(".idiomas");
+  if (idiomas) {
+    document.addEventListener("click", function (e) {
+      if (idiomas.open && !idiomas.contains(e.target)) idiomas.open = false;
+    });
+  }
+
   /* ---------- Menu (celular) ---------- */
   var botao = document.querySelector(".menu-botao");
   var lista = document.getElementById("menu-lista");
@@ -41,9 +59,9 @@
     var li = el("li", "escala");
     var etiqueta = el("div", "escala-ano");
     etiqueta.appendChild(el("span", "ano", item.ano));
-    if (item.data) etiqueta.appendChild(el("span", "data", item.data));
+    if (item.data) etiqueta.appendChild(el("span", "data", t(item.data)));
     li.appendChild(etiqueta);
-    li.appendChild(el("p", "escala-texto", item.texto));
+    li.appendChild(el("p", "escala-texto", t(item.texto)));
     linha.appendChild(li);
   });
 
@@ -52,29 +70,31 @@
   (window.GALERIA || []).forEach(function (foto, i) {
     var fig = el("figure", "foto" + (foto.src ? "" : " vazia"));
     fig.style.setProperty("--giro", ((i % 5) - 2) * 0.8 + "deg");
-    var legenda = foto.titulo + (foto.ano ? " (" + foto.ano + ")" : "");
+    var titulo = t(foto.titulo), credito = t(foto.credito);
+    var legenda = titulo + (foto.ano ? " (" + foto.ano + ")" : "");
     if (foto.src) {
       var b = el("button", "foto-botao");
       b.type = "button";
-      b.setAttribute("aria-label", "Ampliar: " + legenda);
+      b.setAttribute("aria-label", t("Ampliar") + ": " + legenda);
       var img = el("img");
-      img.src = foto.src;
-      img.alt = foto.titulo;
+      img.src = caminho(foto.src);
+      img.alt = titulo;
       img.loading = "lazy";
       b.appendChild(img);
       b.addEventListener("click", function () {
-        ampliar(foto.src, legenda + (foto.credito ? " · " + foto.credito : ""));
+        ampliar(caminho(foto.src), legenda + (credito ? " · " + credito : ""));
       });
       fig.appendChild(b);
     } else {
       var ph = el("div", "foto-espaco");
-      ph.innerHTML = '<img src="img/biplano.svg" alt=""><span>Foto em breve</span>';
+      ph.innerHTML = '<img src="' + RAIZ + 'img/biplano.svg" alt="">';
+      ph.appendChild(el("span", null, t("Foto em breve")));
       fig.appendChild(ph);
     }
     var cap = el("figcaption");
-    cap.appendChild(el("span", "foto-titulo", foto.titulo));
+    cap.appendChild(el("span", "foto-titulo", titulo));
     if (foto.ano) cap.appendChild(el("span", "foto-ano", foto.ano));
-    if (foto.credito) cap.appendChild(el("small", "foto-credito", foto.credito));
+    if (credito) cap.appendChild(el("small", "foto-credito", credito));
     fig.appendChild(cap);
     galeria.appendChild(fig);
   });
@@ -85,56 +105,57 @@
   (window.CONDECORACOES || []).forEach(function (m) {
     if (m.grupo && m.grupo !== grupoAtual) {
       grupoAtual = m.grupo;
-      medalhas.appendChild(el("h3", "medalhas-grupo", m.grupo));
+      medalhas.appendChild(el("h3", "medalhas-grupo", t(m.grupo)));
     }
     var art = el("article", "medalha" + (m.grupo && m.grupo.indexOf("Títulos") !== 0 ? " compacta" : ""));
     if (m.imagem) {
       var img = el("img", "medalha-img");
-      img.src = m.imagem;
-      img.alt = m.nome;
+      img.src = caminho(m.imagem);
+      img.alt = t(m.nome);
       art.appendChild(img);
     } else {
       art.appendChild(el("div", "medalha-disco", m.ano || "★"));
     }
-    art.appendChild(el("h3", null, m.nome));
-    if (m.orgao) art.appendChild(el("p", "medalha-orgao", m.orgao));
-    if (m.descricao) art.appendChild(el("p", null, m.descricao));
+    art.appendChild(el("h3", null, t(m.nome)));
+    if (m.orgao) art.appendChild(el("p", "medalha-orgao", t(m.orgao)));
+    if (m.descricao) art.appendChild(el("p", null, t(m.descricao)));
     medalhas.appendChild(art);
   });
 
   /* ---------- Documentos ---------- */
   var docs = document.getElementById("documentos-lista");
   (window.DOCUMENTOS || []).forEach(function (d) {
+    var dTitulo = t(d.titulo), dCredito = t(d.credito);
     var art = el("article", "documento" + (d.arquivo ? "" : " pendente"));
     var topo = el("div", "documento-topo");
-    topo.appendChild(el("span", "documento-tipo", d.tipo || "Documento"));
+    topo.appendChild(el("span", "documento-tipo", t(d.tipo || "Documento")));
     if (d.ano) topo.appendChild(el("span", "documento-ano", d.ano));
     art.appendChild(topo);
     if (d.miniatura) {
       var b = el("button", "documento-mini");
       b.type = "button";
-      b.setAttribute("aria-label", "Ampliar: " + d.titulo);
+      b.setAttribute("aria-label", t("Ampliar") + ": " + dTitulo);
       var img = el("img");
-      img.src = d.miniatura;
-      img.alt = d.titulo;
+      img.src = caminho(d.miniatura);
+      img.alt = dTitulo;
       img.loading = "lazy";
       b.appendChild(img);
       b.addEventListener("click", function () {
-        ampliar(d.miniatura, d.titulo + (d.credito ? " · " + d.credito : ""));
+        ampliar(caminho(d.miniatura), dTitulo + (dCredito ? " · " + dCredito : ""));
       });
       art.appendChild(b);
     }
-    art.appendChild(el("h3", null, d.titulo));
-    if (d.descricao) art.appendChild(el("p", null, d.descricao));
-    if (d.credito) art.appendChild(el("small", "documento-credito", d.credito));
+    art.appendChild(el("h3", null, dTitulo));
+    if (d.descricao) art.appendChild(el("p", null, t(d.descricao)));
+    if (dCredito) art.appendChild(el("small", "documento-credito", dCredito));
     if (d.arquivo) {
-      var a = el("a", "documento-link", "Abrir documento →");
-      a.href = d.arquivo;
+      var a = el("a", "documento-link", t("Abrir documento") + " →");
+      a.href = caminho(d.arquivo);
       a.target = "_blank";
       a.rel = "noopener";
       art.appendChild(a);
     } else {
-      art.appendChild(el("span", "selo-breve", "Em breve"));
+      art.appendChild(el("span", "selo-breve", t("Em breve")));
     }
     docs.appendChild(art);
   });
