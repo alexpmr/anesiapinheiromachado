@@ -39,3 +39,10 @@ Por enquanto essas imagens são carregadas direto do Wikimedia; se preferir, bai
 ## Contato
 
 Alex Pinheiro Machado · alexpmr@gmail.com
+
+## Idiomas
+
+O site está em português (raiz) e traduzido em inglês (`en/`), espanhol (`es/`), francês (`fr/`), italiano (`it/`) e alemão (`de/`). O seletor fica no canto superior direito do menu.
+
+- Os textos das páginas estão em cada `index.html` da pasta do idioma.
+- Os textos de `js/dados.js` (fotos, documentos, condecorações, linha do tempo) são traduzidos em `js/i18n/<idioma>.js`, um dicionário "texto em português" → "tradução". Ao adicionar uma foto ou documento em `js/dados.js`, ele aparece em todos os idiomas; sem tradução, a legenda aparece em português até ser incluída no dicionário.
