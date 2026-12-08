@@ -224,5 +224,7 @@ window.TRADUCAO = {
   "Alex Pinheiro Machado Rodrigues lança o primeiro site dedicado a ela.": "Alex Pinheiro Machado Rodrigues lance le premier site qui lui est consacré.",
   "Morre no Rio de Janeiro. Suas cinzas estão no Museu de Cabangu, em Santos Dumont (MG).": "Meurt à Rio de Janeiro. Ses cendres reposent au musée de Cabangu, à Santos Dumont (Minas Gerais).",
   "Criado o troféu Anesia Pinheiro Machado de Segurança de Voo.": "Création du trophée Anesia Pinheiro Machado de la sécurité des vols.",
-  "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Sortie du documentaire Anesia, um Voo no Tempo, de Ludmila Ferolla."
+  "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Sortie du documentaire Anesia, um Voo no Tempo, de Ludmila Ferolla.",
+  "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo": "Avec l’aviateur Reynaldo Gonçalves, de la Force publique de São Paulo",
+  "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0": "Revue A Cigarra · Archives publiques de l’État de São Paulo · CC BY-SA 4.0"
 };

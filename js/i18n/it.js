@@ -217,5 +217,7 @@ window.TRADUCAO = {
   "10 mai": "10 mag",
   "Morre no Rio de Janeiro. Suas cinzas estão no Museu de Cabangu, em Santos Dumont (MG).": "Muore a Rio de Janeiro. Le sue ceneri sono nel Museo di Cabangu, a Santos Dumont (Minas Gerais).",
   "Criado o troféu Anesia Pinheiro Machado de Segurança de Voo.": "Viene istituito il trofeo Anesia Pinheiro Machado per la Sicurezza del Volo.",
-  "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Esce il documentario Anesia, um Voo no Tempo, di Ludmila Ferolla."
+  "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Esce il documentario Anesia, um Voo no Tempo, di Ludmila Ferolla.",
+  "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo": "Con l’aviatore Reynaldo Gonçalves, della Forza Pubblica di San Paolo",
+  "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0": "Rivista A Cigarra · Archivio Pubblico dello Stato di San Paolo · CC BY-SA 4.0"
 };

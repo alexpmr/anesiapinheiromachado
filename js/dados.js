@@ -36,6 +36,12 @@ var GALERIA = [
     credito: "Domínio público · Wikimedia Commons"
   },
   {
+    src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Foto_da_For%C3%A7a_Publica_do_Estado_de_S%C3%A3o_Paulo_com_An%C3%A9is_Pinheiro_Machado.jpg",
+    titulo: "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo",
+    ano: "1922",
+    credito: "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0"
+  },
+  {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg/960px-La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg",
     titulo: "Anesia nos Estados Unidos",
     ano: "c. 1948",
