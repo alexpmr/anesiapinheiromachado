@@ -373,3 +373,14 @@ blockquote cite { display: block; margin-top: .5rem; font-style: normal; font-fa
   html { scroll-behavior: auto; }
   .capa-aviao { animation: none; }
 }
+
+/* ---------- Acréscimos: grupos de condecorações, bibliografia, dedicatória ---------- */
+.medalhas-grupo { grid-column: 1 / -1; font-family: var(--f-titulo); font-weight: 400; color: var(--marinho); font-size: 1.6rem; margin: 1.5rem 0 0; border-bottom: 2px dashed var(--ouro); }
+.medalhas-grupo:first-child { margin-top: 0; }
+.biblio-titulo { font-family: var(--f-titulo); font-weight: 400; color: var(--marinho); font-size: 1.5rem; max-width: 860px; }
+.biblio { font-size: .9rem; max-width: 860px; }
+.bilhete-dedicatoria { font-style: italic; color: var(--sepia); border-left: 4px solid var(--ouro); padding-left: 1rem; }
+.bilhete-dedicatoria span { display: block; font-style: normal; font-family: var(--f-maquina); font-size: .8rem; margin-top: .3rem; }
+.medalha.compacta { padding: 1.1rem 1rem; }
+.medalha.compacta .medalha-disco { width: 58px; height: 58px; font-size: .95rem; margin-top: 14px; }
+.medalha.compacta h3 { font-size: 1.1rem; }

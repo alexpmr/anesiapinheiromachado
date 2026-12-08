@@ -81,8 +81,13 @@
 
   /* ---------- Condecorações ---------- */
   var medalhas = document.getElementById("medalhas");
+  var grupoAtual = null;
   (window.CONDECORACOES || []).forEach(function (m) {
-    var art = el("article", "medalha");
+    if (m.grupo && m.grupo !== grupoAtual) {
+      grupoAtual = m.grupo;
+      medalhas.appendChild(el("h3", "medalhas-grupo", m.grupo));
+    }
+    var art = el("article", "medalha" + (m.grupo && m.grupo.indexOf("Títulos") !== 0 ? " compacta" : ""));
     if (m.imagem) {
       var img = el("img", "medalha-img");
       img.src = m.imagem;
