@@ -256,7 +256,7 @@ window.TRADUCAO = {
   "Retrato 3×4, o mesmo da licença mexicana": "Foto tessera, la stessa della licenza messicana",
   "O Navion Super 260 PT-AGH, do voo pelas Américas": "Il Navion Super 260 PT-AGH, del volo attraverso le Americhe",
   "Na cabine, de óculos escuros": "Nell’abitacolo, con gli occhiali da sole",
-  "Em cerimônia de gala": "A una cerimonia di gala",
+  "Em cerimônia de gala com o presidente Juscelino Kubitschek": "A una cerimonia di gala con il presidente Juscelino Kubitschek",
   "Cumprimentando autoridades": "Salutando le autorità",
   "Em cerimônia oficial": "A una cerimonia ufficiale",
   "Homenageada entre colegas": "Omaggiata tra i colleghi",
