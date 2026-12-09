@@ -246,7 +246,7 @@ window.TRADUCAO = {
   "Festejada pela multidão depois de um voo": "Celebrated by the crowd after a flight",
   "Recepção em sua homenagem": "A reception in her honour",
   "Entre amigos e admiradores": "Among friends and admirers",
-  "Com três cavalheiros": "With three gentlemen",
+  "Com seu querido amigo, Santos Dumont": "With her dear friend, Santos Dumont",
   "Na cabine, de capacete e óculos de voo": "In the cockpit, with helmet and goggles",
   "No biplano de prefixo A-PM": "In the biplane registered A-PM",
   "Retrato de gola alta, com os óculos de voo": "Portrait in a turtleneck, holding her goggles",

@@ -41,7 +41,7 @@ var GALERIA = [
   { src: "fotos/familia-multidao.jpg", titulo: "Festejada pela multidão depois de um voo", ano: "anos 1920", credito: "Acervo da família" },
   { src: "fotos/familia-recepcao-1.jpg", titulo: "Recepção em sua homenagem", ano: "anos 1920", credito: "Acervo da família" },
   { src: "fotos/familia-recepcao-2.jpg", titulo: "Entre amigos e admiradores", ano: "anos 1920", credito: "Acervo da família" },
-  { src: "fotos/familia-tres-cavalheiros.jpg", titulo: "Com três cavalheiros", ano: "anos 1920", credito: "Acervo da família" },
+  { src: "fotos/familia-tres-cavalheiros.jpg", titulo: "Com seu querido amigo, Santos Dumont", ano: "anos 1920", credito: "Acervo da família" },
   {
     src: "https://upload.wikimedia.org/wikipedia/commons/e/e9/Foto_da_For%C3%A7a_Publica_do_Estado_de_S%C3%A3o_Paulo_com_An%C3%A9is_Pinheiro_Machado.jpg",
     titulo: "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo",

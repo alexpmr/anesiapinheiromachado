@@ -242,7 +242,7 @@ window.TRADUCAO = {
   "Festejada pela multidão depois de um voo": "Festeggiata dalla folla dopo un volo",
   "Recepção em sua homenagem": "Ricevimento in suo onore",
   "Entre amigos e admiradores": "Tra amici e ammiratori",
-  "Com três cavalheiros": "Con tre signori",
+  "Com seu querido amigo, Santos Dumont": "Con il suo caro amico, Santos Dumont",
   "Na cabine, de capacete e óculos de voo": "Nell’abitacolo, con casco e occhiali di volo",
   "No biplano de prefixo A-PM": "Nel biplano con marche A-PM",
   "Retrato de gola alta, com os óculos de voo": "Ritratto con dolcevita e occhiali di volo",
