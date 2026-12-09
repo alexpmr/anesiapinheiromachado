@@ -17,6 +17,8 @@
   var TR = window.TRADUCAO || {};
   var RAIZ = window.RAIZ || "";
   function t(s) { return s && TR[s] ? TR[s] : s; }
+  /* Alguns acervos (ex.: Brasiliana Fotográfica) bloqueiam imagens quando recebem o endereço do site como referência. */
+  function semReferencia(img) { img.referrerPolicy = "no-referrer"; return img; }
   function caminho(s) { return s && !/^(https?:)?\/\//.test(s) ? RAIZ + s : s; }
 
   var idiomas = document.querySelector(".idiomas");
@@ -42,7 +44,7 @@
 
   /* ---------- Ampliação de imagens ---------- */
   var dialogo = document.getElementById("ampliacao");
-  var dImg = dialogo.querySelector("img");
+  var dImg = semReferencia(dialogo.querySelector("img"));
   var dLegenda = dialogo.querySelector(".ampliacao-legenda");
   var dAlternar = el("button", "ampliacao-alternar");
   dAlternar.type = "button";
@@ -91,6 +93,7 @@
       b.type = "button";
       b.setAttribute("aria-label", t("Ampliar") + ": " + legenda);
       var img = el("img");
+      semReferencia(img);
       img.src = caminho(foto.src);
       img.alt = titulo;
       img.loading = "lazy";
@@ -124,6 +127,7 @@
     var art = el("article", "medalha" + (m.grupo && m.grupo.indexOf("Títulos") !== 0 ? " compacta" : ""));
     if (m.imagem) {
       var img = el("img", "medalha-img");
+      semReferencia(img);
       img.src = caminho(m.imagem);
       img.alt = t(m.nome);
       art.appendChild(img);
@@ -150,6 +154,7 @@
       b.type = "button";
       b.setAttribute("aria-label", t("Ampliar") + ": " + dTitulo);
       var img = el("img");
+      semReferencia(img);
       img.src = caminho(d.miniatura);
       img.alt = dTitulo;
       img.loading = "lazy";
