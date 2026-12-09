@@ -238,7 +238,7 @@ window.TRADUCAO = {
   "Retrato 3×4, o mesmo da licença mexicana": "Retrato de carné, el de la licencia mexicana",
   "O Navion Super 260 PT-AGH, do voo pelas Américas": "El Navion Super 260 PT-AGH, del vuelo por las Américas",
   "Na cabine, de óculos escuros": "En la cabina, con gafas de sol",
-  "Em cerimônia de gala": "En una ceremonia de gala",
+  "Em cerimônia de gala com o presidente Juscelino Kubitschek": "En una ceremonia de gala con el presidente Juscelino Kubitschek",
   "Cumprimentando autoridades": "Saludando a las autoridades",
   "Em cerimônia oficial": "En una ceremonia oficial",
   "Homenageada entre colegas": "Homenajeada entre colegas",

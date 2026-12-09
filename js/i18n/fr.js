@@ -263,7 +263,7 @@ window.TRADUCAO = {
   "Retrato 3×4, o mesmo da licença mexicana": "Photo d’identité, celle de la licence mexicaine",
   "O Navion Super 260 PT-AGH, do voo pelas Américas": "Le Navion Super 260 PT-AGH, du vol à travers les Amériques",
   "Na cabine, de óculos escuros": "Dans le cockpit, en lunettes de soleil",
-  "Em cerimônia de gala": "Lors d’une cérémonie de gala",
+  "Em cerimônia de gala com o presidente Juscelino Kubitschek": "Lors d’une cérémonie de gala avec le président Juscelino Kubitschek",
   "Cumprimentando autoridades": "Saluant les officiels",
   "Em cerimônia oficial": "Lors d’une cérémonie officielle",
   "Homenageada entre colegas": "Honorée parmi ses collègues",

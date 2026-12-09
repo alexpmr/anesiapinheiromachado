@@ -97,7 +97,7 @@ var GALERIA = [
   },
   { src: "fotos/restauradas/familia-navion-pt-agh.jpg", original: "fotos/familia-navion-pt-agh.jpg", titulo: "O Navion Super 260 PT-AGH, do voo pelas Américas", ano: "1951", credito: "Acervo da família" },
   { src: "fotos/restauradas/familia-cabine-oculos-escuros.jpg", original: "fotos/familia-cabine-oculos-escuros.jpg", titulo: "Na cabine, de óculos escuros", ano: "", credito: "Acervo da família" },
-  { src: "fotos/restauradas/familia-cerimonia-gala.jpg", original: "fotos/familia-cerimonia-gala.jpg", titulo: "Em cerimônia de gala", ano: "", credito: "Acervo da família" },
+  { src: "fotos/restauradas/familia-cerimonia-gala.jpg", original: "fotos/familia-cerimonia-gala.jpg", titulo: "Em cerimônia de gala com o presidente Juscelino Kubitschek", ano: "", credito: "Acervo da família" },
   { src: "fotos/restauradas/familia-cumprimentos.jpg", original: "fotos/familia-cumprimentos.jpg", titulo: "Cumprimentando autoridades", ano: "", credito: "Acervo da família" },
   { src: "fotos/restauradas/familia-cerimonia-1.jpg", original: "fotos/familia-cerimonia-1.jpg", titulo: "Em cerimônia oficial", ano: "", credito: "Acervo da família" },
   { src: "fotos/restauradas/familia-cerimonia-2.jpg", original: "fotos/familia-cerimonia-2.jpg", titulo: "Homenageada entre colegas", ano: "", credito: "Acervo da família" },
