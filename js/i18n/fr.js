@@ -236,5 +236,7 @@ window.TRADUCAO = {
   "anos 1940": "années 1940",
   "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica": "Musée aérospatial (MUSAL) · Brasiliana Fotográfica",
   "Com Donald Dionne, instrutor-chefe da Pan American, em cores": "Avec Donald Dionne, instructeur en chef de la Pan American, en couleurs",
-  "Smithsonian Institution Archives · colorização de Benjamin Thomas": "Smithsonian Institution Archives · colorisée par Benjamin Thomas"
+  "Smithsonian Institution Archives · colorização de Benjamin Thomas": "Smithsonian Institution Archives · colorisée par Benjamin Thomas",
+  "Smithsonian Institution Archives (data do arquivo: c. 1948) · colorização de Benjamin Thomas": "Smithsonian Institution Archives (date des archives : vers 1948) · colorisée par Benjamin Thomas",
+  "Smithsonian Institution Archives (data do arquivo: c. 1948) · sem restrições conhecidas": "Smithsonian Institution Archives (date des archives : vers 1948) · sans restriction connue"
 };
