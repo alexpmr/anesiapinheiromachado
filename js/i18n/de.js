@@ -14,9 +14,7 @@ window.TRADUCAO = {
   "Acervo da família": "Familienarchiv",
   "Diante do Caudron G.3 do voo São Paulo–Rio": "Vor der Caudron G.3 des Flugs São Paulo–Rio",
   "Domínio público · Wikimedia Commons": "Gemeinfrei · Wikimedia Commons",
-  "Anesia nos Estados Unidos": "Anesia in den Vereinigten Staaten",
   "Smithsonian Institution Archives · sem restrições conhecidas": "Smithsonian Institution Archives · keine bekannten Einschränkungen",
-  "Com Donald Dionne, instrutor-chefe da Pan American": "Mit Donald Dionne, Cheffluglehrer der Pan American",
   "Com o piloto Dean E. Robinson, da Pan American": "Mit dem Piloten Dean E. Robinson von der Pan American",
   "Infância em Itapetininga": "Kindheit in Itapetininga",
   "O brevê nº 77": "Der Flugschein Nr. 77",
@@ -226,7 +224,6 @@ window.TRADUCAO = {
   "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla.": "Der Dokumentarfilm Anesia, um Voo no Tempo von Ludmila Ferolla erscheint.",
   "Com o aviador Reynaldo Gonçalves, da Força Pública de São Paulo": "Mit dem Flieger Reynaldo Gonçalves von der Força Pública von São Paulo",
   "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0": "Zeitschrift A Cigarra · Staatsarchiv São Paulo · CC BY-SA 4.0",
-  "Diante do Caudron G.3 “Bandeirante”": "Vor der Caudron G.3 „Bandeirante“",
   "De óculos de voo, diante da hélice de um biplano": "Mit Fliegerbrille vor dem Propeller eines Doppeldeckers",
   "Em traje de montaria, com um cavalo": "In Reitkleidung, mit einem Pferd",
   "Na cabine aberta, de óculos de voo": "Im offenen Cockpit, mit Fliegerbrille",
@@ -236,6 +233,5 @@ window.TRADUCAO = {
   "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica": "Luft- und Raumfahrtmuseum (MUSAL) · Brasiliana Fotográfica",
   "Com Donald Dionne, instrutor-chefe da Pan American, em cores": "Mit Donald Dionne, Cheffluglehrer der Pan American, in Farbe",
   "Smithsonian Institution Archives · colorização de Benjamin Thomas": "Smithsonian Institution Archives · koloriert von Benjamin Thomas",
-  "Smithsonian Institution Archives (data do arquivo: c. 1948) · colorização de Benjamin Thomas": "Smithsonian Institution Archives (Archivdatierung: um 1948) · koloriert von Benjamin Thomas",
-  "Smithsonian Institution Archives (data do arquivo: c. 1948) · sem restrições conhecidas": "Smithsonian Institution Archives (Archivdatierung: um 1948) · keine bekannten Einschränkungen"
+  "Smithsonian Institution Archives (data do arquivo: c. 1948) · colorização de Benjamin Thomas": "Smithsonian Institution Archives (Archivdatierung: um 1948) · koloriert von Benjamin Thomas"
 };

@@ -42,12 +42,6 @@ var GALERIA = [
     credito: "Revista A Cigarra · Arquivo Público do Estado de São Paulo · CC BY-SA 4.0"
   },
   {
-    src: "https://www.smithsonianeducation.org/scitech/impacto/images/aviation/avimage07a_large.jpg",
-    titulo: "Diante do Caudron G.3 “Bandeirante”",
-    ano: "1922",
-    credito: "Smithsonian Education · Impacto"
-  },
-  {
     src: "https://brasilianafotografica.bn.gov.br/brasiliana/bitstream/handle/20.500.12156.1/13073/Anesia%20Pinheiro%20Machado%20-%20XIII%20-%20cx%2014.jpg.jpg?sequence=9&isAllowed=y",
     titulo: "De óculos de voo, diante da hélice de um biplano",
     ano: "anos 1920",
@@ -60,22 +54,10 @@ var GALERIA = [
     credito: "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica"
   },
   {
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg/960px-La_aviadora_An%C3%A9sia_Pinheiro_Machado.jpg",
-    titulo: "Anesia nos Estados Unidos",
-    ano: "c. 1948",
-    credito: "Smithsonian Institution Archives · sem restrições conhecidas"
-  },
-  {
     src: "fotos/anesia-dionne-colorida.jpg",
     titulo: "Com Donald Dionne, instrutor-chefe da Pan American, em cores",
     ano: "1943",
     credito: "Smithsonian Institution Archives (data do arquivo: c. 1948) · colorização de Benjamin Thomas"
-  },
-  {
-    src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Left_to_right-_Anesia_Pinheiro_Machado_%281904-1999%29_and_Donald_Dionne_%288492316156%29.jpg/960px-Left_to_right-_Anesia_Pinheiro_Machado_%281904-1999%29_and_Donald_Dionne_%288492316156%29.jpg",
-    titulo: "Com Donald Dionne, instrutor-chefe da Pan American",
-    ano: "1943",
-    credito: "Smithsonian Institution Archives (data do arquivo: c. 1948) · sem restrições conhecidas"
   },
   {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Left_to_right-_Anesia_Pinheiro_Machado_%281902-1999%29_and_Pilot_Dean_E._Robinson_%288492315930%29.jpg/960px-Left_to_right-_Anesia_Pinheiro_Machado_%281902-1999%29_and_Pilot_Dean_E._Robinson_%288492315930%29.jpg",
