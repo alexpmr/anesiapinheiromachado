@@ -11,6 +11,7 @@ window.TRADUCAO = {
   "Abrir documento": "Open document",
   "Em breve": "Coming soon",
   "Na cabine do Navion Super 260, com as bandeiras dos países visitados": "In the cockpit of the Navion Super 260, with the flags of the countries she visited",
+  "O Navion de prefixo PT-AGH, com as bandeiras dos países visitados no nariz": "The Navion registered PT-AGH, with the flags of the countries she visited on the nose",
   "Acervo da família": "Family collection",
   "Diante do Caudron G.3 do voo São Paulo–Rio": "In front of the Caudron G.3 of the São Paulo–Rio flight",
   "Domínio público · Wikimedia Commons": "Public domain · Wikimedia Commons",
