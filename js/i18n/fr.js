@@ -234,5 +234,7 @@ window.TRADUCAO = {
   "De macacão de voo, junto a um biplano": "En combinaison de vol, à côté d’un biplan",
   "anos 1920": "années 1920",
   "anos 1940": "années 1940",
-  "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica": "Musée aérospatial (MUSAL) · Brasiliana Fotográfica"
+  "Museu Aeroespacial (MUSAL) · Brasiliana Fotográfica": "Musée aérospatial (MUSAL) · Brasiliana Fotográfica",
+  "Com Donald Dionne, instrutor-chefe da Pan American, em cores": "Avec Donald Dionne, instructeur en chef de la Pan American, en couleurs",
+  "Smithsonian Institution Archives · colorização de Benjamin Thomas": "Smithsonian Institution Archives · colorisée par Benjamin Thomas"
 };
