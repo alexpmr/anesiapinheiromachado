@@ -44,10 +44,23 @@
   var dialogo = document.getElementById("ampliacao");
   var dImg = dialogo.querySelector("img");
   var dLegenda = dialogo.querySelector(".ampliacao-legenda");
-  function ampliar(src, legenda) {
+  var dAlternar = el("button", "ampliacao-alternar");
+  dAlternar.type = "button";
+  dLegenda.parentNode.insertBefore(dAlternar, dLegenda.nextSibling);
+  var dFontes = null, dMostrandoOriginal = false;
+  function rotuloAlternar() {
+    dAlternar.textContent = dMostrandoOriginal ? t("Ver foto restaurada") : t("Ver original sem restauração");
+    dImg.src = dMostrandoOriginal ? dFontes.original : dFontes.restaurada;
+  }
+  dAlternar.addEventListener("click", function () { dMostrandoOriginal = !dMostrandoOriginal; rotuloAlternar(); });
+  function ampliar(src, legenda, original) {
     dImg.src = src;
     dImg.alt = legenda;
     dLegenda.textContent = legenda;
+    dFontes = original ? { restaurada: src, original: original } : null;
+    dMostrandoOriginal = false;
+    dAlternar.hidden = !original;
+    if (original) rotuloAlternar();
     dialogo.showModal();
   }
   dialogo.querySelector(".ampliacao-fechar").addEventListener("click", function () { dialogo.close(); });
@@ -83,7 +96,7 @@
       img.loading = "lazy";
       b.appendChild(img);
       b.addEventListener("click", function () {
-        ampliar(caminho(foto.src), legenda + (credito ? " · " + credito : ""));
+        ampliar(caminho(foto.src), legenda + (credito ? " · " + credito : "") + (foto.original ? " · " + t("Foto restaurada") : ""), foto.original ? caminho(foto.original) : null);
       });
       fig.appendChild(b);
     } else {

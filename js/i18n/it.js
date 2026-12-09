@@ -339,5 +339,8 @@ window.TRADUCAO = {
   "Curso da CAA em Houston e da Pan American em Nova York; licença americana nº 361.625 (3 de julho), com habilitações de instrutora (13 de julho) e voo por instrumentos (18 de agosto).": "Corso della CAA a Houston e della Pan American a New York; licenza americana n. 361.625 (3 luglio), con abilitazioni di istruttrice (13 luglio) e volo strumentale (18 agosto).",
   "Licença de piloto privado nº 725 no México (12 de janeiro).": "Licenza di pilota privata n. 725 in Messico (12 gennaio).",
   "Licença de piloto honorária do Uruguai.": "Licenza di pilota onoraria dell’Uruguay.",
-  "23 nov": "23 nov"
+  "23 nov": "23 nov",
+  "Ver original sem restauração": "Vedi l’originale non restaurato",
+  "Ver foto restaurada": "Vedi la foto restaurata",
+  "Foto restaurada": "Foto restaurata"
 };
