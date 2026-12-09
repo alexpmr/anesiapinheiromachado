@@ -248,7 +248,7 @@ window.TRADUCAO = {
   "Festejada pela multidão depois de um voo": "Von der Menge nach einem Flug gefeiert",
   "Recepção em sua homenagem": "Empfang zu ihren Ehren",
   "Entre amigos e admiradores": "Unter Freunden und Bewunderern",
-  "Com três cavalheiros": "Mit drei Herren",
+  "Com seu querido amigo, Santos Dumont": "Mit ihrem lieben Freund Santos Dumont",
   "Na cabine, de capacete e óculos de voo": "Im Cockpit, mit Fliegerhaube und Brille",
   "No biplano de prefixo A-PM": "Im Doppeldecker mit dem Kennzeichen A-PM",
   "Retrato de gola alta, com os óculos de voo": "Porträt im Rollkragen, mit Fliegerbrille",
