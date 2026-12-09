@@ -423,3 +423,15 @@ blockquote cite { display: block; margin-top: .5rem; font-style: normal; font-fa
 .idiomas li a:hover, .idiomas li a:focus { background: rgba(201,164,67,.18); color: var(--ouro); }
 .idiomas li a[aria-current] { color: var(--ouro); }
 .idiomas li a[aria-current]::before { content: "✈ "; }
+
+/* ---------- Dedicatória manuscrita de Anesia (1997) e assinatura ---------- */
+.dedicatoria-anesia { max-width: 900px; margin: 2.5rem auto 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.8rem; align-items: center; background: var(--papel); color: var(--marinho); padding: 1.4rem; border: 1px solid var(--ouro); box-shadow: 0 10px 28px rgba(0,0,0,.3); }
+.dedicatoria-anesia img { width: 100%; height: auto; display: block; transform: rotate(-1.5deg); box-shadow: 0 4px 14px rgba(0,0,0,.25); background: #fff; }
+.dedicatoria-anesia figcaption p { margin: 0 0 .8rem; }
+.dedicatoria-titulo { font-family: var(--f-maquina); font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; color: var(--vermelho); }
+.dedicatoria-texto { font-style: italic; line-height: 1.6; }
+.dedicatoria-assinatura { font-family: var(--f-maquina); font-size: .85rem; }
+.dedicatoria-audio span { display: block; font-family: var(--f-maquina); font-size: .75rem; letter-spacing: .08em; margin-bottom: .3rem; }
+.dedicatoria-audio audio { width: 100%; max-width: 320px; }
+.rodape-assinatura { display: block; width: min(320px, 70vw); height: auto; margin: -.4rem auto .8rem; }
+@media (max-width: 700px) { .dedicatoria-anesia { grid-template-columns: 1fr; } }
