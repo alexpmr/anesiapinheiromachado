@@ -68,14 +68,14 @@ var GALERIA = [
   {
     src: "fotos/anesia-dionne-colorida.jpg",
     titulo: "Com Donald Dionne, instrutor-chefe da Pan American, em cores",
-    ano: "c. 1948",
-    credito: "Smithsonian Institution Archives · colorização de Benjamin Thomas"
+    ano: "1943",
+    credito: "Smithsonian Institution Archives (data do arquivo: c. 1948) · colorização de Benjamin Thomas"
   },
   {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Left_to_right-_Anesia_Pinheiro_Machado_%281904-1999%29_and_Donald_Dionne_%288492316156%29.jpg/960px-Left_to_right-_Anesia_Pinheiro_Machado_%281904-1999%29_and_Donald_Dionne_%288492316156%29.jpg",
     titulo: "Com Donald Dionne, instrutor-chefe da Pan American",
-    ano: "c. 1948",
-    credito: "Smithsonian Institution Archives · sem restrições conhecidas"
+    ano: "1943",
+    credito: "Smithsonian Institution Archives (data do arquivo: c. 1948) · sem restrições conhecidas"
   },
   {
     src: "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Left_to_right-_Anesia_Pinheiro_Machado_%281902-1999%29_and_Pilot_Dean_E._Robinson_%288492315930%29.jpg/960px-Left_to_right-_Anesia_Pinheiro_Machado_%281902-1999%29_and_Pilot_Dean_E._Robinson_%288492315930%29.jpg",
