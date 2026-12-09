@@ -8,6 +8,7 @@ window.TRADUCAO = {
   "Foto em breve": "Foto próximamente",
   "Em breve": "Próximamente",
   "Na cabine do Navion Super 260, com as bandeiras dos países visitados": "En la cabina del Navion Super 260, con las banderas de los países visitados",
+  "O Navion de prefixo PT-AGH, com as bandeiras dos países visitados no nariz": "El Navion de matrícula PT-AGH, con las banderas de los países visitados en el morro",
   "Acervo da família": "Archivo de la familia",
   "Diante do Caudron G.3 do voo São Paulo–Rio": "Delante del Caudron G.3 del vuelo São Paulo–Río",
   "Domínio público · Wikimedia Commons": "Dominio público · Wikimedia Commons",

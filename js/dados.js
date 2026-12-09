@@ -30,6 +30,12 @@ var GALERIA = [
     credito: "Acervo da família"
   },
   {
+    src: "fotos/navion-pt-agh.jpg",
+    titulo: "O Navion de prefixo PT-AGH, com as bandeiras dos países visitados no nariz",
+    ano: "c. 1951",
+    credito: "Acervo da família"
+  },
+  {
     src: "https://upload.wikimedia.org/wikipedia/commons/9/9b/An%C3%A9sia_Pinheiro_Machado_%281922%29.jpg",
     titulo: "Diante do Caudron G.3 do voo São Paulo–Rio",
     ano: "1922",
