@@ -105,7 +105,7 @@ var GALERIA = [
   { src: "fotos/familia-quadro-medalhas.jpg", titulo: "Quadro com suas medalhas", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-insignia-volo.jpg", titulo: "Insígnia de asas “VOLO”", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-exposicao-santos-dumont.jpg", titulo: "Em exposição, junto ao selo de 1969 em homenagem a Santos Dumont e aos astronautas da Apollo 11 e a uma maquete do 14-Bis", ano: "", credito: "Acervo da família" },
-  { src: "fotos/familia-casal.jpg", titulo: "Com um casal de amigos", ano: "", credito: "Acervo da família" },
+  { src: "fotos/familia-casal.jpg", titulo: "Seus pais, Aurélia de Vasconcelos e Gustavo Gomes Pinheiro Machado", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-senhor-oculos.jpg", titulo: "Com um senhor de óculos", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-anos-1990.jpg", titulo: "Em visita, já nonagenária", ano: "anos 1990", credito: "Acervo da família" },
   { src: "fotos/familia-retrato-asas.jpg", titulo: "Com as asas de piloto e suas condecorações", ano: "", credito: "Acervo da família" },

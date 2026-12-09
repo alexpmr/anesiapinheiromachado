@@ -271,7 +271,7 @@ window.TRADUCAO = {
   "Quadro com suas medalhas": "Tableau de ses médailles",
   "Insígnia de asas “VOLO”": "Insigne ailé « VOLO »",
   "Em exposição, junto ao selo de 1969 em homenagem a Santos Dumont e aos astronautas da Apollo 11 e a uma maquete do 14-Bis": "Lors d’une exposition, près du timbre de 1969 en hommage à Santos Dumont et aux astronautes d’Apollo 11 et d’une maquette du 14-Bis",
-  "Com um casal de amigos": "Avec un couple d’amis",
+  "Seus pais, Aurélia de Vasconcelos e Gustavo Gomes Pinheiro Machado": "Ses parents, Aurélia de Vasconcelos et Gustavo Gomes Pinheiro Machado",
   "Com um senhor de óculos": "Avec un monsieur à lunettes",
   "Em visita, já nonagenária": "En visite, déjà nonagénaire",
   "Com as asas de piloto e suas condecorações": "Avec ses ailes de pilote et ses décorations",
