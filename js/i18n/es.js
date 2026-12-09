@@ -248,7 +248,7 @@ window.TRADUCAO = {
   "Em exposição, junto ao selo de 1969 em homenagem a Santos Dumont e aos astronautas da Apollo 11 e a uma maquete do 14-Bis": "En una exposición, junto al sello de 1969 en homenaje a Santos Dumont y a los astronautas del Apolo 11 y a una maqueta del 14-Bis",
   "Seus pais, Aurélia de Vasconcelos e Gustavo Gomes Pinheiro Machado": "Sus padres, Aurélia de Vasconcelos y Gustavo Gomes Pinheiro Machado",
   "Com um senhor de óculos": "Con un señor de gafas",
-  "Em visita, já nonagenária": "De visita, ya nonagenaria",
+  "Com o Comandante Omar Fontana, da Transbrasil": "Con el Comandante Omar Fontana, de Transbrasil",
   "Com as asas de piloto e suas condecorações": "Con sus alas de piloto y sus condecoraciones",
   "De macacão, com o capacete “ANESIA”": "Con mono de vuelo y el casco “ANESIA”",
   "Caderneta dos Pilotos": "Libreta de los Pilotos",

@@ -107,7 +107,7 @@ var GALERIA = [
   { src: "fotos/familia-exposicao-santos-dumont.jpg", titulo: "Em exposição, junto ao selo de 1969 em homenagem a Santos Dumont e aos astronautas da Apollo 11 e a uma maquete do 14-Bis", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-casal.jpg", titulo: "Seus pais, Aurélia de Vasconcelos e Gustavo Gomes Pinheiro Machado", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-senhor-oculos.jpg", titulo: "Com um senhor de óculos", ano: "", credito: "Acervo da família" },
-  { src: "fotos/familia-anos-1990.jpg", titulo: "Em visita, já nonagenária", ano: "anos 1990", credito: "Acervo da família" },
+  { src: "fotos/familia-anos-1990.jpg", titulo: "Com o Comandante Omar Fontana, da Transbrasil", ano: "anos 1990", credito: "Acervo da família" },
   { src: "fotos/familia-retrato-asas.jpg", titulo: "Com as asas de piloto e suas condecorações", ano: "", credito: "Acervo da família" },
   { src: "fotos/familia-capacete-anesia.jpg", titulo: "De macacão, com o capacete “ANESIA”", ano: "", credito: "Acervo da família" },
   { titulo: "Nos filmes mudos", ano: "1924–1925" },
