@@ -46,3 +46,13 @@ O site está em português (raiz) e traduzido em inglês (`en/`), espanhol (`es/
 
 - Os textos das páginas estão em cada `index.html` da pasta do idioma.
 - Os textos de `js/dados.js` (fotos, documentos, condecorações, linha do tempo) são traduzidos em `js/i18n/<idioma>.js`, um dicionário "texto em português" → "tradução". Ao adicionar uma foto ou documento em `js/dados.js`, ele aparece em todos os idiomas; sem tradução, a legenda aparece em português até ser incluída no dicionário.
+
+## Estatísticas de acesso (`/stats/`)
+
+O painel público de estatísticas fica em `https://anesiapinheiromachado.com.br/stats/` (sem senha, fora dos buscadores). Precisa de PHP 8 com SQLite, como na hospedagem Hostinger; não funciona em hospedagem só estática (GitHub Pages, Netlify).
+
+- **O que coleta:** cada página vista (endereço, título, idioma da página), de onde veio a visita (site de origem), país/estado/cidade aproximados pelo IP, navegador, sistema, tipo de aparelho, largura da tela e o tempo com a página visível na tela. Não usa cookies; robôs e navegadores automatizados são ignorados.
+- **Como coleta:** a linha `<script src="/stats/beacon.js" defer></script>` antes de `</body>` em cada `index.html` (raiz e pastas de idioma). Página nova precisa da mesma linha.
+- **Onde ficam os dados:** num banco SQLite na pasta `anesia-stats`, criada sozinha ao lado do `public_html` no servidor (fora do site e fora do Git). A base de localização (db-ip.com) é baixada sozinha uma vez por mês.
+- **Configuração:** `stats/config.php` (nome, domínio, pasta dos dados e cores). Os demais arquivos de `stats/` vêm prontos do pacote do Mountain Bike Brasília e não devem ser editados aqui.
+- **Não contar o próprio navegador:** abra `/stats/`, vá em "Sobre estes dados" e clique em "Não contar os acessos deste navegador" (repita em cada navegador/aparelho).
