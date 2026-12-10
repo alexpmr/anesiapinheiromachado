@@ -8,4 +8,5 @@ return [
     'cor'         => '#c9a443',                       // cor de destaque: o ouro do site (--ouro em css/estilo.css)
     'cor_borda'   => '#7a5b18',                       // tom mais escuro do ouro (--ouro-escuro)
     'cor_link'    => '#b5302b',                       // vermelho dos links do site (--vermelho), contraste 6,1:1 sobre branco
+    'icone'       => '',                               // ícone da aba do painel (caminho no site; '' = nenhum)
 ];
