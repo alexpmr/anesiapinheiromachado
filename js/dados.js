@@ -134,16 +134,7 @@ var DOCUMENTOS = [
   { titulo: "Provas Aéreas Femininas da Semana da Asa", descricao: "Capa do regulamento do Aero Club do Brasil para as primeiras provas femininas, em 1940.", ano: "1940", tipo: "Regulamento", arquivo: "documentos/regulamento-semana-da-asa-1940.jpg", miniatura: "documentos/mini/regulamento-semana-da-asa-1940.jpg", credito: "Acervo da família" },
   { titulo: "Regulamento: as manobras acrobáticas", descricao: "Página do regulamento das provas femininas de 1940.", ano: "1940", tipo: "Regulamento", arquivo: "documentos/regulamento-manobras-1940.jpg", miniatura: "documentos/mini/regulamento-manobras-1940.jpg", credito: "Acervo da família" },
   { titulo: "Regulamento: a pontuação", descricao: "Página do regulamento das provas femininas de 1940.", ano: "1940", tipo: "Regulamento", arquivo: "documentos/regulamento-pontuacao-1940.jpg", miniatura: "documentos/mini/regulamento-pontuacao-1940.jpg", credito: "Acervo da família" },
-  {
-    titulo: "Recorte do jornal A Noite",
-    descricao: "Matéria de 15 de maio de 1940 sobre a exibição acrobática de Anesia para Elizabeth L. McQueen.",
-    ano: "1940",
-    tipo: "Recorte de jornal",
-    arquivo: "https://upload.wikimedia.org/wikipedia/commons/f/fc/An%C3%A9sia_Pinheiro_Machado_-_recorte_do_jornal_A_NOITE.jpg",
-    miniatura: "https://upload.wikimedia.org/wikipedia/commons/f/fc/An%C3%A9sia_Pinheiro_Machado_-_recorte_do_jornal_A_NOITE.jpg",
-    credito: "Biblioteca Nacional Digital · CC BY-SA 4.0"
-  },
-  { titulo: "Caderneta de voo", descricao: "Caderneta da carta nº 146 de piloto de aeronave mercante, do Departamento de Aeronáutica Civil, 19 de agosto de 1940.", ano: "1940", tipo: "Caderneta de voo", arquivo: "documentos/caderneta-de-voo-1940.jpg", miniatura: "documentos/mini/caderneta-de-voo-1940.jpg", credito: "Acervo da família" },
+    { titulo: "Caderneta de voo", descricao: "Caderneta da carta nº 146 de piloto de aeronave mercante, do Departamento de Aeronáutica Civil, 19 de agosto de 1940.", ano: "1940", tipo: "Caderneta de voo", arquivo: "documentos/caderneta-de-voo-1940.jpg", miniatura: "documentos/mini/caderneta-de-voo-1940.jpg", credito: "Acervo da família" },
   { titulo: "Licença desportiva FAI nº 8", descricao: "Comissão Desportiva do Aero Club do Brasil, Rio de Janeiro, 16 de junho de 1941. Registra o nascimento em Itapetininga, em 5 de junho de 1902.", ano: "1941", tipo: "Licença", arquivo: "documentos/licenca-desportiva-fai-1941.jpg", miniatura: "documentos/mini/licenca-desportiva-fai-1941.jpg", credito: "Acervo da família" },
   { titulo: "Carteira de jornalista profissional", descricao: "Sindicato dos Jornalistas Profissionais do Rio de Janeiro, 1941.", ano: "1941", tipo: "Carteira", arquivo: "documentos/carteira-jornalista-1941.jpg", miniatura: "documentos/mini/carteira-jornalista-1941.jpg", credito: "Acervo da família" },
   { titulo: "Licença de piloto comercial (EUA)", descricao: "Airman Rating Record nº 361.625, de 3 de julho de 1943: monomotor terrestre de 90 a 270 hp, instrutora de voo (13 de julho) e voo por instrumentos (18 de agosto).", ano: "1943", tipo: "Licença", arquivo: "documentos/licenca-caa-eua-1943.jpg", miniatura: "documentos/mini/licenca-caa-eua-1943.jpg", credito: "Acervo da família" },
@@ -156,14 +147,7 @@ var DOCUMENTOS = [
   { titulo: "Diploma Paul Tissandier", descricao: "Federação Aeronáutica Internacional, Paris, 21 de setembro de 1954: “Doyenne des aviatrices du monde”.", ano: "1954", tipo: "Diploma", arquivo: "documentos/diploma-paul-tissandier-1954.jpg", miniatura: "documentos/mini/diploma-paul-tissandier-1954.jpg", credito: "Acervo da família" },
   { titulo: "Licença de piloto honorária (Uruguai)", descricao: "Dirección de Aeronáutica Civil, Montevidéu, 23 de novembro de 1956.", ano: "1956", tipo: "Licença", arquivo: "documentos/licenca-uruguai-1956.jpg", miniatura: "documentos/mini/licenca-uruguai-1956.jpg", credito: "Acervo da família" },
   { titulo: "Carteira de imprensa de O Aeronauta", descricao: "Redatora do jornal O Aeronauta, “um jornal a serviço da aviação”, 1959–1960.", ano: "1959", tipo: "Carteira", arquivo: "documentos/carteira-imprensa-1959.jpg", miniatura: "documentos/mini/carteira-imprensa-1959.jpg", credito: "Acervo da família" },
-  {
-    titulo: "“Flying High: Her Specialty”",
-    descricao: "Reportagem do Evening Star (Washington), 3 de outubro de 1961, reproduzida pelo Smithsonian.",
-    ano: "1961",
-    tipo: "Reportagem",
-    arquivo: "https://www.smithsonianeducation.org/scitech/impacto/graphic/aviation/anesia.html"
-  },
-  { titulo: "Tiny Broadwick Award", descricao: "Placa do OX5 Club of America: suas atividades “encorajaram mulheres do mundo inteiro a participar da aeronáutica”.", ano: "1966", tipo: "Placa", arquivo: "documentos/tiny-broadwick-1966.jpg", miniatura: "documentos/mini/tiny-broadwick-1966.jpg", credito: "Acervo da família" },
+    { titulo: "Tiny Broadwick Award", descricao: "Placa do OX5 Club of America: suas atividades “encorajaram mulheres do mundo inteiro a participar da aeronáutica”.", ano: "1966", tipo: "Placa", arquivo: "documentos/tiny-broadwick-1966.jpg", miniatura: "documentos/mini/tiny-broadwick-1966.jpg", credito: "Acervo da família" },
   { titulo: "Prêmio Edward Warner", descricao: "Organização da Aviação Civil Internacional (OACI).", ano: "1989", tipo: "Diploma" },
   { titulo: "Capa da revista aerea", descricao: "“La voz aeronáutica en la América Latina”, com sua foto de 1922.", ano: "1992", tipo: "Revista", arquivo: "documentos/capa-revista-aerea-1992.jpg", miniatura: "documentos/mini/capa-revista-aerea-1992.jpg", credito: "Acervo da família" },
   { titulo: "Heroínas en…", descricao: "Artigo de 50º aniversário, com foto autografada e dedicada por Anesia.", ano: "", tipo: "Revista", arquivo: "documentos/capa-heroinas-autografada.jpg", miniatura: "documentos/mini/capa-heroinas-autografada.jpg", credito: "Acervo da família" },
@@ -181,7 +165,6 @@ var CONDECORACOES = [
   { grupo: "Títulos e prêmios internacionais", nome: "Citações da USAF e da Air Force Association", ano: "1972", orgao: "Estados Unidos", descricao: "Citações da Força Aérea dos Estados Unidos e da Associação da Força Aérea, em março de 1972." },
   { grupo: "Títulos e prêmios internacionais", nome: "Prêmio Edward Warner", ano: "1989", orgao: "Organização da Aviação Civil Internacional (OACI)", descricao: "A mais alta distinção da aviação civil internacional." },
   { grupo: "Títulos e prêmios internacionais", nome: "Doutora Honoris Causa", ano: "", orgao: "Universidade de Morón, Argentina", descricao: "Em Direito Aeronáutico e Espacial." },
-
   { grupo: "Condecorações militares brasileiras", nome: "Medalha do Atlântico Sul", ano: "1950", orgao: "Ministério da Aeronáutica" },
   { grupo: "Condecorações militares brasileiras", nome: "Medalha de Guerra", ano: "1951", orgao: "Ministério da Guerra" },
   { grupo: "Condecorações militares brasileiras", nome: "Ordem do Mérito Aeronáutico", ano: "1956", orgao: "Ministério da Aeronáutica", descricao: "Oficial em 1956, Comendador em 1967 e Grande Oficial em 6 de abril de 1972." },
@@ -193,12 +176,10 @@ var CONDECORACOES = [
   { grupo: "Condecorações militares brasileiras", nome: "Mérito das Forças Armadas", ano: "1987", orgao: "EMFA", descricao: "Cavaleiro em junho de 1987, Oficial em junho de 1988." },
   { grupo: "Condecorações militares brasileiras", nome: "Distinção do Mérito Judiciário Militar", ano: "", orgao: "Justiça Militar" },
   { grupo: "Condecorações militares brasileiras", nome: "Medalha PM de Brasília", ano: "", orgao: "Polícia Militar do Distrito Federal" },
-
   { grupo: "Condecorações militares estrangeiras", nome: "Medalha da Aeronáutica", ano: "1952", orgao: "França", descricao: "Setembro de 1952." },
   { grupo: "Condecorações militares estrangeiras", nome: "Cruz Peruana al Mérito Aeronáutico", ano: "1956", orgao: "Força Aérea do Peru", descricao: "Grau de Oficial, setembro de 1956." },
   { grupo: "Condecorações militares estrangeiras", nome: "Medalha do Ministério da Defesa", ano: "", orgao: "Paraguai" },
   { grupo: "Condecorações militares estrangeiras", nome: "Cruz de Aviação", ano: "1976", orgao: "Força Aérea da Venezuela", descricao: "10 de dezembro de 1976, como hóspede oficial da Semana da Aviação venezuelana." },
-
   { grupo: "Condecorações civis brasileiras", nome: "Ordem Nacional do Mérito", ano: "1959", orgao: "Governo Federal", descricao: "Grau de Cavaleiro, 7 de setembro de 1959." },
   { grupo: "Condecorações civis brasileiras", nome: "Medalha da Constituição", ano: "1965", orgao: "Assembleia Legislativa de São Paulo", descricao: "9 de julho de 1965." },
   { grupo: "Condecorações civis brasileiras", nome: "Medalha Valor Cívico", ano: "1965", orgao: "Governo do Estado de São Paulo", descricao: "17 de novembro de 1965." },
@@ -212,18 +193,15 @@ var CONDECORACOES = [
   { grupo: "Condecorações civis brasileiras", nome: "Medalha M.M.D.C.", ano: "", orgao: "Movimento Constitucionalista de São Paulo" },
   { grupo: "Condecorações civis brasileiras", nome: "Réplica da medalha de São Bento", ano: "1922", orgao: "Presente de Alberto Santos Dumont", descricao: "Seu amuleto pela vida toda." },
   { grupo: "Condecorações civis brasileiras", nome: "Prêmio da Prefeitura do Rio de Janeiro", ano: "1922", orgao: "Pelo voo do Centenário" },
-
   { grupo: "Condecorações civis estrangeiras", nome: "Orden al Mérito Bernardo O’Higgins", ano: "1951", orgao: "Chile", descricao: "Grau de Oficial, abril de 1951." },
   { grupo: "Condecorações civis estrangeiras", nome: "Orden Nacional del Mérito", ano: "1958", orgao: "Paraguai", descricao: "Grau de Oficial." },
   { grupo: "Condecorações civis estrangeiras", nome: "Grande Colar da Ordem Pioneira da Rosa dos Ventos", ano: "1967", orgao: "International Committee of Aerospace Activities · Alemanha", descricao: "14 de setembro de 1967." },
-
   { grupo: "Cidadanias honorárias", nome: "Cidadã Carioca", ano: "1957", orgao: "Câmara do Distrito Federal", descricao: "Decreto nº 13.591, de 20 de agosto de 1957." },
   { grupo: "Cidadanias honorárias", nome: "Cidadã Paulistana", ano: "1958", orgao: "Câmara Municipal de São Paulo", descricao: "Resolução nº 13, de 1958." },
   { grupo: "Cidadanias honorárias", nome: "Keokuk (Iowa) e Sallisaw (Oklahoma)", ano: "1969", orgao: "Estados Unidos", descricao: "21 e 26 de julho de 1969." },
   { grupo: "Cidadanias honorárias", nome: "Estado do Missouri", ano: "1970", orgao: "Estados Unidos", descricao: "6 de agosto de 1970." },
   { grupo: "Cidadanias honorárias", nome: "Baton Rouge (Louisiana)", ano: "1971", orgao: "Estados Unidos", descricao: "10 de julho de 1971." },
   { grupo: "Cidadanias honorárias", nome: "Atchison (Kansas)", ano: "1978", orgao: "Estados Unidos", descricao: "“Distinguished Honorary Citizen”, na cidade natal de Amelia Earhart." },
-
   { grupo: "Brevês e licenças de piloto", nome: "Brevê internacional nº 77", ano: "1922", orgao: "FAI · Aeroclube do Brasil", descricao: "9 de abril de 1922." },
   { grupo: "Brevês e licenças de piloto", nome: "Piloto privado nº 271 e comercial nº 146", ano: "1940", orgao: "DAC", descricao: "1º de julho e 15 de agosto de 1940." },
   { grupo: "Brevês e licenças de piloto", nome: "Piloto instrutor", ano: "1942", orgao: "Aeroclube do Brasil (nº 76) e DAC (nº 60)", descricao: "26 de setembro e 20 de outubro de 1942." },
@@ -275,5 +253,34 @@ var LINHA_DO_TEMPO = [
   { ano: "1998", texto: "Alex Pinheiro Machado Rodrigues lança o primeiro site dedicado a ela." },
   { ano: "1999", data: "10 mai", texto: "Morre no Rio de Janeiro. Suas cinzas estão no Museu de Cabangu, em Santos Dumont (MG)." },
   { ano: "2000", texto: "Criado o troféu Anesia Pinheiro Machado de Segurança de Voo." },
-  { ano: "2001", texto: "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla." }
+  { ano: "2001", texto: "Lançamento do documentário Anesia, um Voo no Tempo, de Ludmila Ferolla." },
+  { ano: "2026", data: "9 dez", texto: "O INCAER descerra seu quadro na Galeria de Patronos e a escolhe como patrona da cadeira nº 21 do seu Conselho Superior." }
+];
+
+/*  REPORTAGENS: notícias e reportagens sobre Anesia (mais recentes primeiro).
+ *  "titulo" é a manchete original; "resumo" é traduzido em js/i18n/. "imagem" é opcional. */
+var REPORTAGENS = [
+  {
+    titulo: "INCAER empossa três novos membros do Conselho Superior e homenageia pioneira da aviação brasileira",
+    veiculo: "Força Aérea Brasileira (FAB)",
+    data: "11 de dezembro de 2026",
+    resumo: "Em cerimônia em Brasília, em 9 de dezembro de 2026, o Instituto Histórico-Cultural da Aeronáutica descerrou o quadro de Anesia na Galeria de Patronos e a escolheu como patrona da nova cadeira nº 21 do seu Conselho Superior.",
+    url: "https://www.fab.mil.br/noticias/institucional/27136/2026/12/incaer-empossa-tres-novos-membros-do-conselho-superior-e-homenageia-pioneira-da-aviacao-brasileira/"
+  },
+  {
+    titulo: "Flying High: Her Specialty",
+    veiculo: "Evening Star (Washington)",
+    data: "3 de outubro de 1961",
+    resumo: "Reportagem americana sobre a aviadora brasileira, reproduzida pelo Smithsonian.",
+    url: "https://www.smithsonianeducation.org/scitech/impacto/graphic/aviation/anesia.html"
+  },
+  {
+    titulo: "Recorte do jornal A Noite",
+    veiculo: "A Noite (Rio de Janeiro)",
+    data: "15 de maio de 1940",
+    resumo: "Matéria de 15 de maio de 1940 sobre a exibição acrobática de Anesia para Elizabeth L. McQueen.",
+    imagem: "https://upload.wikimedia.org/wikipedia/commons/f/fc/An%C3%A9sia_Pinheiro_Machado_-_recorte_do_jornal_A_NOITE.jpg",
+    url: "https://upload.wikimedia.org/wikipedia/commons/f/fc/An%C3%A9sia_Pinheiro_Machado_-_recorte_do_jornal_A_NOITE.jpg",
+    credito: "Biblioteca Nacional Digital · CC BY-SA 4.0"
+  }
 ];
