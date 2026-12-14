@@ -349,5 +349,14 @@ window.TRADUCAO = {
   "23 nov": "23 nov.",
   "Ver original sem restauração": "Voir l’original non restauré",
   "Ver foto restaurada": "Voir la photo restaurée",
-  "Foto restaurada": "Photo restaurée"
+  "Foto restaurada": "Photo restaurée",
+  "O INCAER descerra seu quadro na Galeria de Patronos e a escolhe como patrona da cadeira nº 21 do seu Conselho Superior.": "L’INCAER dévoile son portrait dans la Galerie des patrons et la choisit comme patronne du fauteuil nº 21 de son Conseil supérieur.",
+  "9 dez": "9 déc.",
+  "11 de dezembro de 2026": "11 décembre 2026",
+  "3 de outubro de 1961": "3 octobre 1961",
+  "15 de maio de 1940": "15 mai 1940",
+  "Força Aérea Brasileira (FAB)": "Force aérienne brésilienne (FAB)",
+  "Em cerimônia em Brasília, em 9 de dezembro de 2026, o Instituto Histórico-Cultural da Aeronáutica descerrou o quadro de Anesia na Galeria de Patronos e a escolheu como patrona da nova cadeira nº 21 do seu Conselho Superior.": "Lors d’une cérémonie à Brasília, le 9 décembre 2026, l’Institut historique et culturel de l’Aéronautique a dévoilé le portrait d’Anesia dans sa Galerie des patrons et l’a choisie comme patronne du nouveau fauteuil nº 21 de son Conseil supérieur.",
+  "Reportagem americana sobre a aviadora brasileira, reproduzida pelo Smithsonian.": "Reportage américain sur l’aviatrice brésilienne, reproduit par le Smithsonian.",
+  "Ler reportagem": "Lire l’article"
 };

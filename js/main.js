@@ -140,6 +140,42 @@
     medalhas.appendChild(art);
   });
 
+  /* ---------- Reportagens ---------- */
+  var reps = document.getElementById("reportagens-lista");
+  if (reps) (window.REPORTAGENS || []).forEach(function (r) {
+    var art = el("article", "reportagem");
+    var topo = el("div", "reportagem-topo");
+    topo.appendChild(el("span", "reportagem-veiculo", t(r.veiculo)));
+    if (r.data) topo.appendChild(el("span", "reportagem-data", t(r.data)));
+    art.appendChild(topo);
+    var rTitulo = t(r.titulo), rCredito = t(r.credito);
+    if (r.imagem) {
+      var b = el("button", "reportagem-imagem");
+      b.type = "button";
+      b.setAttribute("aria-label", t("Ampliar") + ": " + rTitulo);
+      var img = semReferencia(el("img"));
+      img.src = caminho(r.imagem);
+      img.alt = rTitulo;
+      img.loading = "lazy";
+      b.appendChild(img);
+      b.addEventListener("click", function () {
+        ampliar(caminho(r.imagem), rTitulo + (rCredito ? " · " + rCredito : ""));
+      });
+      art.appendChild(b);
+    }
+    art.appendChild(el("h3", null, rTitulo));
+    if (r.resumo) art.appendChild(el("p", null, t(r.resumo)));
+    if (rCredito) art.appendChild(el("small", "documento-credito", rCredito));
+    if (r.url) {
+      var a = el("a", "reportagem-link", t("Ler reportagem") + " →");
+      a.href = r.url;
+      a.target = "_blank";
+      a.rel = "noopener";
+      art.appendChild(a);
+    }
+    reps.appendChild(art);
+  });
+
   /* ---------- Documentos ---------- */
   var docs = document.getElementById("documentos-lista");
   (window.DOCUMENTOS || []).forEach(function (d) {
